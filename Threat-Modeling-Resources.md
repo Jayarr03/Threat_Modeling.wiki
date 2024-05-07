@@ -30,3 +30,5 @@ https://github.com/Autodesk/continuous-threat-modeling
 https://threat-modeling.net/threat-modeling-of-threat-modeling/
 
 https://github.com/arnepadmos/threats#examples
+
+https://github.com/hysnsec/awesome-threat-modelling
