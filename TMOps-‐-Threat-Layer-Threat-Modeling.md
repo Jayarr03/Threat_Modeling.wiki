@@ -1,10 +1,8 @@
-# 3_Layer_Threat_Model
-
-## Purpose 
+#Purpose 
 
 This model proposes a methodology for deconstructing system representation in threat models. 
 
-## Layers
+#Layers
 
 Threat models consist of three primary layers with the following considerations. 
 
